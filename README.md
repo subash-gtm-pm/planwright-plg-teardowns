@@ -1,6 +1,6 @@
 # Planwright
 
-[![CI](https://img.shields.io/badge/CI-GitHub%20Actions-2088FF)](.github/workflows/ci.yml)
+[![CI](https://github.com/subash-gtm-pm/planwright-plg-teardowns/actions/workflows/ci.yml/badge.svg)](https://github.com/subash-gtm-pm/planwright-plg-teardowns/actions/workflows/ci.yml)
 [![Pages](https://img.shields.io/badge/deploy-GitHub%20Pages-1d5c3d)](.github/workflows/pages.yml)
 [![License](https://img.shields.io/badge/license-MIT-8f3d1b)](LICENSE)
 [![Verified](https://img.shields.io/badge/prices%20verified-2026--12--03-1c1612)](docs/methodology.md)

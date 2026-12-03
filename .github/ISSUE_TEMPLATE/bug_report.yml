@@ -1,0 +1,25 @@
+name: Bug report
+description: A wrong price, a broken calculator path, or a site defect.
+title: "[bug] "
+labels: ["bug"]
+body:
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened
+      description: Include the page, the input, and the figure you believe is wrong.
+    validations:
+      required: true
+  - type: textarea
+    id: source
+    attributes:
+      label: Source
+      description: If this is a pricing error, paste the public URL and the date you checked it.
+    validations:
+      required: true
+  - type: textarea
+    id: expect
+    attributes:
+      label: What you expected
+    validations:
+      required: true

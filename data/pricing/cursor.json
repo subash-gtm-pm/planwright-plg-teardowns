@@ -1,0 +1,287 @@
+{
+  "schema_version": 1,
+  "slug": "cursor",
+  "company": "Cursor",
+  "product": "Grok Build, sold as part of The X Subscription",
+  "verified_date": "2026-12-03",
+  "currency": "USD",
+  "value_metric": "Per-seat subscription plus a weekly pool of first-party model usage. Third-party models are billed separately from prepaid credit. The dollar size of the weekly pool is not publicly listed; only multipliers of Plus are.",
+  "naming_note": "On 2026-12-03, https://cursor.com/pricing returned HTTP 200 after redirecting to https://grok.com/pricing. Help and docs URLs on cursor.com redirected to docs.grok.com. The pages name the coding product Grok Build and sell it inside The X Subscription (Grok, Grok Build, and X). This file records that resolved public price list. It does not reconstruct any earlier Cursor price list.",
+  "retrievals": [
+    {
+      "requested_url": "https://cursor.com/pricing",
+      "effective_url": "https://grok.com/pricing",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL"
+    },
+    {
+      "requested_url": "https://cursor.com/help/account-and-billing/pricing",
+      "effective_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    },
+    {
+      "requested_url": "https://cursor.com/docs/models-and-pricing",
+      "effective_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    },
+    {
+      "requested_url": "https://cursor.com/docs/account/teams/pricing",
+      "effective_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    },
+    {
+      "requested_url": "https://cursor.com/help/models-and-usage/usage-limits",
+      "effective_url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    }
+  ],
+  "plans": [
+    {
+      "id": "free",
+      "name": "Free",
+      "surface": "individual",
+      "monthly": {"id": "cursor.free.monthly", "value": 0, "unit": "USD per month", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Personal pricing card: Free $0 /month."},
+      "annual_total": null,
+      "usage_multiplier_vs_plus": null,
+      "third_party_models": "Not available"
+    },
+    {
+      "id": "plus",
+      "name": "Plus",
+      "surface": "individual",
+      "monthly": {"id": "cursor.plus.monthly", "value": 8, "unit": "USD per month", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Personal pricing card: Plus $8 /month. Help doc table: Plus $8/mo."},
+      "annual_total": {"id": "cursor.plus.annual_total", "value": 80, "unit": "USD per year", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Help doc: Annual billing is $80/yr for Plus."},
+      "usage_multiplier_vs_plus": {"id": "cursor.plus.multiplier", "value": 1, "unit": "times Plus included usage", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Help doc lists Plus included usage as Base. The pricing page calls it a shared AI usage pool. The multiplier 1 is the base those other tiers multiply."},
+      "third_party_models": "Not available"
+    },
+    {
+      "id": "premium",
+      "name": "Premium",
+      "surface": "individual_and_teams",
+      "monthly": {"id": "cursor.premium.monthly", "value": 30, "unit": "USD per month", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Personal pricing card: Premium $30 /month. Teams doc: Premium $30/user/mo."},
+      "annual_total": {"id": "cursor.premium.annual_total", "value": 300, "unit": "USD per year", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Help doc: Annual billing is $300/yr for Premium. The same sentence does not list a Teams annual price."},
+      "usage_multiplier_vs_plus": {"id": "cursor.premium.multiplier", "value": 4, "unit": "times Plus included usage", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Pricing page: 4x more usage compared to Plus. Help doc: Premium $30/mo, 4x Plus."},
+      "third_party_models": "API list price, from prepaid credit"
+    },
+    {
+      "id": "super",
+      "name": "Super",
+      "surface": "individual_and_teams",
+      "monthly": {"id": "cursor.super.monthly", "value": 100, "unit": "USD per month", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Personal pricing card: Super $100 /month. Teams doc: Super $100/user/mo."},
+      "annual_total": {"id": "cursor.super.annual_total", "value": 1000, "unit": "USD per year", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Help doc: Annual billing is $1,000/yr for Super."},
+      "usage_multiplier_vs_plus": {"id": "cursor.super.multiplier", "value": 15, "unit": "times Plus included usage", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Pricing page: 15x more usage compared to Plus. Help doc: Super $100/mo, 15x Plus."},
+      "teams_vs_premium_multiplier": {"id": "cursor.super.vs_premium", "value": 3.75, "unit": "times Premium weekly pool", "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing", "verified_date": "2026-12-03", "source_note": "Teams doc: Super weekly usage pool is 3.75x Premium."},
+      "third_party_models": "API list price, from prepaid credit"
+    },
+    {
+      "id": "ultra",
+      "name": "Ultra",
+      "surface": "individual_and_teams",
+      "monthly": {"id": "cursor.ultra.monthly", "value": 200, "unit": "USD per month", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Personal pricing card: Ultra $200 /month. Teams doc: Ultra $200/user/mo."},
+      "annual_total": {"id": "cursor.ultra.annual_total", "value": 2000, "unit": "USD per year", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Help doc: Annual billing is $2,000/yr for Ultra."},
+      "usage_multiplier_vs_plus": {"id": "cursor.ultra.multiplier", "value": 50, "unit": "times Plus included usage", "source_url": "https://grok.com/pricing", "verified_date": "2026-12-03", "source_note": "Pricing page: 50x more usage compared to Plus. Help doc: Ultra $200/mo, 50x Plus."},
+      "teams_vs_premium_multiplier": {"id": "cursor.ultra.vs_premium", "value": 12.5, "unit": "times Premium weekly pool", "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing", "verified_date": "2026-12-03", "source_note": "Teams doc: Ultra weekly usage pool is 12.5x Premium."},
+      "third_party_models": "API list price, from prepaid credit"
+    }
+  ],
+  "legacy_plans": [
+    {"id": "cursor.legacy.hobby", "name": "Hobby", "value": 0, "unit": "USD per month", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Legacy plan table: Hobby Free. Not available to new customers."},
+    {"id": "cursor.legacy.pro", "name": "Pro", "value": 20, "unit": "USD per month", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Legacy plan table: Pro $20/mo, comparable to Premium. Existing subscribers only."},
+    {"id": "cursor.legacy.pro_plus", "name": "Pro+", "value": 60, "unit": "USD per month", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Legacy plan table: Pro+ $60/mo, comparable to Super. Existing subscribers only."},
+    {"id": "cursor.legacy.ultra", "name": "Ultra (legacy)", "value": 200, "unit": "USD per month", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Legacy plan table: Ultra $200/mo. Existing subscribers only."},
+    {"id": "cursor.legacy.teams_standard", "name": "Teams Standard", "value": 40, "unit": "USD per user per month", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Legacy plan table: Teams Standard $40/user/mo. Teams doc repeats Standard ($40/user/mo) for teams created before The X Subscription."},
+    {"id": "cursor.legacy.teams_premium", "name": "Teams Premium", "value": 120, "unit": "USD per user per month", "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing", "verified_date": "2026-12-03", "source_note": "Legacy plan table: Teams Premium $120/user/mo. Teams doc says Premium ($120/user/mo) with 5x the Standard allowance for those legacy teams."},
+    {"id": "cursor.legacy.teams_premium_allowance_multiple", "name": "Legacy Teams Premium allowance vs Standard", "value": 5, "unit": "times Standard allowance", "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing", "verified_date": "2026-12-03", "source_note": "Teams doc: legacy Premium seat has 5x the Standard allowance."},
+    {"id": "cursor.legacy.max_mode_surcharge_percent", "name": "Legacy Max Mode surcharge", "value": 20, "unit": "percent on top of API rate", "source_url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits", "verified_date": "2026-12-03", "source_note": "Usage and limits: on legacy request-based plans, Max Mode is billed at the model's API rate plus 20%. Current plans don't include Max Mode."}
+  ],
+  "numbers": [
+    {
+      "id": "cursor.token_rate_per_million",
+      "value": 0.25,
+      "unit": "USD per million tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Models & pricing: on Teams and Enterprise, eligible third-party model requests include a Grok Build Token Rate of $0.25 per million tokens. Individual plans don't pay it."
+    },
+    {
+      "id": "cursor.prepaid_credit_expiry_days",
+      "value": 365,
+      "unit": "days after purchase",
+      "source_url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits",
+      "verified_date": "2026-12-03",
+      "source_note": "Usage and limits: each top-up stays available until used or until it expires (currently 365 days after purchase)."
+    },
+    {
+      "id": "cursor.composer_2_5.input_per_million",
+      "value": 0.5,
+      "unit": "USD per million input tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Included-model rate card: Composer 2.5 input $0.5/M. These rates apply when you buy additional usage beyond the weekly pool."
+    },
+    {
+      "id": "cursor.composer_2_5.cache_read_per_million",
+      "value": 0.2,
+      "unit": "USD per million cache-read tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Included-model rate card: Composer 2.5 cache read $0.2/M."
+    },
+    {
+      "id": "cursor.composer_2_5.output_per_million",
+      "value": 2.5,
+      "unit": "USD per million output tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Included-model rate card: Composer 2.5 output $2.5/M."
+    },
+    {
+      "id": "cursor.grok_4_7.input_per_million",
+      "value": 2,
+      "unit": "USD per million input tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Included-model rate card: Grok 4.7 input $2/M."
+    },
+    {
+      "id": "cursor.grok_4_7.cache_read_per_million",
+      "value": 0.5,
+      "unit": "USD per million cache-read tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Included-model rate card: Grok 4.7 cache read $0.5/M."
+    },
+    {
+      "id": "cursor.grok_4_7.output_per_million",
+      "value": 6,
+      "unit": "USD per million output tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Included-model rate card: Grok 4.7 output $6/M."
+    },
+    {
+      "id": "cursor.token_rate_cache_read_exemption",
+      "value": 0.1,
+      "unit": "USD per million cache-read tokens",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "The token rate does not apply to third-party models whose cache-read price is strictly below $0.10 per million tokens across every pricing tier."
+    },
+    {
+      "id": "cursor.teams.free_seat",
+      "value": 0,
+      "unit": "USD per user per month",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Teams doc: Free seat is $0/user/mo and has no team usage allowance."
+    },
+    {
+      "id": "cursor.cancel_notice_hours",
+      "value": 24,
+      "unit": "hours before renewal",
+      "source_url": "https://grok.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing page: Cancel anytime, at least 24 hours prior to renewal to avoid additional charges."
+    },
+    {
+      "id": "cursor.legacy.start_india_inr",
+      "value": 649,
+      "unit": "INR per month, tax inclusive",
+      "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Legacy plan table: Start (India only) ₹649/mo, tax inclusive, comparable to Plus. Not used by the dollar calculator."
+    }
+  ],
+  "statements": [
+    {
+      "id": "cursor.pool_dollars_unlisted",
+      "text": "The dollar or request size of the weekly included pool is not publicly listed. Pages publish only Limited, Base, 4x Plus, 15x Plus, and 50x Plus.",
+      "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "cursor.teams_annual_unlisted",
+      "text": "An annual price for Teams seats is not publicly listed. The annual figures in the help doc are stated for Plus, Premium, Super, and Ultra, not for the per-seat Teams price.",
+      "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "cursor.enterprise_price",
+      "text": "Enterprise is a custom plan. The pricing page says to talk to sales about custom rate limits, dedicated infrastructure, SSO, compliance, and volume pricing. Dollar price is not publicly listed.",
+      "source_url": "https://grok.com/pricing",
+      "verified_date": "2026-12-03",
+      "display": "Custom (contact sales)"
+    },
+    {
+      "id": "cursor.enterprise_pools",
+      "text": "Enterprise plans include pooled usage across Grok and Grok Build. On Teams, seats do not share weekly pools with each other.",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.weekly_reset_no_rollover",
+      "text": "On The X Subscription the included pool refreshes weekly. Unused included usage does not roll over. Prepaid credit does not reset with the weekly pool.",
+      "source_url": "https://docs.grok.com/build/agents-window/help/models-and-usage/usage-limits",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.plus_not_on_teams",
+      "text": "Plus is not available for teams. Teams seat tiers are Premium, Super, Ultra, and a Free seat.",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.third_party_from_first_request",
+      "text": "Third-party models are not part of the included pool. On Premium and above they are billed at API list price from the first request, paid from prepaid credit.",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.router_bill_shock",
+      "text": "Cost mode bills as a first-party request and draws from the included pool. On Teams and Enterprise, Balance and Intelligence bill at the routed model's list price, and a third-party route also incurs the token rate unless the model is exempt.",
+      "source_url": "https://docs.grok.com/build/agents-window/models-and-pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.active_seats",
+      "text": "Teams bills per active paid seat, not pre-allocated seats. Adding a member mid-cycle creates a pro-rated charge. Downgrading applies at the end of the billing period.",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.prices_exclude_tax",
+      "text": "Prices shown do not include applicable taxes. The help doc says prices exclude tax.",
+      "source_url": "https://grok.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.plus_feature_cliff",
+      "text": "Plus runs first-party models at fixed settings and does not include Auto, Cloud Agents, Automations, Bugbot, Origin, third-party models, or your own API keys. Premium adds those.",
+      "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.spend_cap",
+      "text": "A monthly additional usage limit caps paid additional usage even if prepaid credit remains. On Teams, additional usage stops when the prepaid balance is empty or the team limit is reached, whichever comes first.",
+      "source_url": "https://docs.grok.com/build/agents-window/account/teams/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "cursor.india_start",
+      "text": "Legacy Start is India only at ₹649/mo, tax inclusive, and is mapped to Plus. It is not part of the current US-dollar price list used by the calculator.",
+      "source_url": "https://docs.grok.com/build/agents-window/help/account-and-billing/pricing",
+      "verified_date": "2026-12-03"
+    }
+  ]
+}

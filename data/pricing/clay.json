@@ -1,0 +1,448 @@
+{
+  "schema_version": 1,
+  "slug": "clay",
+  "company": "Clay",
+  "product": "Clay",
+  "verified_date": "2026-12-03",
+  "currency": "USD",
+  "value_metric": "Two meters sold together: Actions (platform capacity) and Data Credits (marketplace data and AI).",
+  "retrievals": [
+    {
+      "requested_url": "https://www.clay.com/pricing",
+      "effective_url": "https://www.clay.com/pricing",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    },
+    {
+      "requested_url": "https://university.clay.com/docs/plans-and-billing",
+      "effective_url": "https://university.clay.com/docs/plans-and-billing",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    },
+    {
+      "requested_url": "https://university.clay.com/docs/actions-data-credits",
+      "effective_url": "https://university.clay.com/docs/actions-data-credits",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL and WebFetch"
+    }
+  ],
+  "numbers": [
+    {
+      "id": "clay.annual_toggle_save_percent",
+      "value": 10,
+      "unit": "percent",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing page billing toggle is labeled Annual · Save 10%."
+    },
+    {
+      "id": "clay.topup_premium_percent",
+      "value": 30,
+      "unit": "percent",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: Launch and Growth credit top-ups are Buy more at a 30% premium. Docs repeat one-off data credits at a 30% premium."
+    },
+    {
+      "id": "clay.data_credit_starts_at_usd",
+      "value": 0.05,
+      "unit": "USD per data credit",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "FAQ: Data Credits start at $0.05 each and become more cost-effective as you grow."
+    },
+    {
+      "id": "clay.action_starts_under_usd",
+      "value": 0.01,
+      "unit": "USD per action",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "FAQ: Actions start at less than $0.01 each. Stored as the published ceiling, not an exact rate."
+    },
+    {
+      "id": "clay.free.actions_per_month",
+      "value": 500,
+      "unit": "actions per month",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Free card: Includes 500 actions/mo. FAQ repeats 500 Actions/mo."
+    },
+    {
+      "id": "clay.free.actions_per_year",
+      "value": 6000,
+      "unit": "actions per year",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Free card also prints Includes 6,000 actions/year and 6K actions/yr."
+    },
+    {
+      "id": "clay.free.data_credits_per_month",
+      "value": 100,
+      "unit": "data credits per month",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Free card: 100 data credits/mo. FAQ: Comes with 100 Data Credits."
+    },
+    {
+      "id": "clay.free.data_credits_per_year",
+      "value": 1200,
+      "unit": "data credits per year",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Free card prints 1.2K data credits/yr."
+    },
+    {
+      "id": "clay.free.table_row_cap",
+      "value": 200,
+      "unit": "rows per table",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Free feature list and FAQ: up to 200 rows per table."
+    },
+    {
+      "id": "clay.free.workflow_runs_cap",
+      "value": 100,
+      "unit": "runs per workflow",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table, Workflows row, Free column: 100 runs/workflow only."
+    },
+    {
+      "id": "clay.free.cli_search_results_30d",
+      "value": 100,
+      "unit": "search results per 30 days",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: Build with Clay via CLI / API, Free: 100 search results / 30 days."
+    },
+    {
+      "id": "clay.launch.cli_search_results_30d",
+      "value": 1000000,
+      "unit": "search results per 30 days",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: Launch and Growth CLI/API search is 1M search results / 30 days."
+    },
+    {
+      "id": "clay.enterprise.cli_search_results_30d",
+      "value": 10000000,
+      "unit": "search results per 30 days",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: Enterprise CLI/API search is 10M search results / 30 days."
+    },
+    {
+      "id": "clay.paid.table_row_cap_docs",
+      "value": 50000,
+      "unit": "rows per table",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing: Launch and Growth table limit 50,000 rows per table. FAQ on the pricing page says Launch includes up to 50,000 rows per table. Bulk enrichment of more than 50K records at once is an Enterprise fence on the pricing comparison table."
+    },
+    {
+      "id": "clay.trial.days",
+      "value": 14,
+      "unit": "days",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing page buttons say Start 14-day trial. Docs confirm a 14-day free trial."
+    },
+    {
+      "id": "clay.trial.data_credits",
+      "value": 1000,
+      "unit": "data credits",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing: Clay offers a 14-day free trial with 1,000 data credits."
+    },
+    {
+      "id": "clay.typical_record_credits_low",
+      "value": 6,
+      "unit": "data credits per fully enriched record",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing: Each fully enriched record typically costs 6-20 data credits."
+    },
+    {
+      "id": "clay.typical_record_credits_high",
+      "value": 20,
+      "unit": "data credits per fully enriched record",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing: Each fully enriched record typically costs 6-20 data credits."
+    },
+    {
+      "id": "clay.actions_cover_customer_share_percent",
+      "value": 90,
+      "unit": "percent of customers",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "FAQ: Each plan includes enough Actions to cover 90% of customer usage. Docs say 90% of customers will never hit their actions limit."
+    },
+    {
+      "id": "clay.monthly_credit_balance_cap_multiple",
+      "value": 2,
+      "unit": "times monthly credit allowance",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: on Launch and Growth, unused credits can accumulate up to 2x your monthly credit amount. Docs state the same 2× cap for monthly plans."
+    },
+    {
+      "id": "clay.annual_credit_rollover_percent",
+      "value": 15,
+      "unit": "percent of annual data credits",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing: annual plans can roll over up to 15% of annual data credits if you renew on the same or a higher-tier plan. The pricing FAQ assigns a 15% prior-year rollover to Enterprise. The comparison table prints both phrases on the Launch and Growth rollover cell."
+    },
+    {
+      "id": "clay.variable_ai_under_estimate_percent",
+      "value": 75,
+      "unit": "percent of runs",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "FAQ: usage data shows that 75% of variable-priced AI runs cost less than the estimate."
+    },
+    {
+      "id": "clay.launch.card_headline_annual_usd_per_month",
+      "value": 167,
+      "unit": "USD per month, billed annually",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Launch plan card headline prints $167/mo while the Annual toggle is selected in the retrieved page."
+    },
+    {
+      "id": "clay.launch.faq_starting_monthly_usd",
+      "value": 185,
+      "unit": "USD per month",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "FAQ: Launch (starting at $185/mo), includes 2,500 Data Credits and 15,000 Actions/mo. Docs repeat Starting at $185/month for that same bundle."
+    },
+    {
+      "id": "clay.growth.card_headline_annual_usd_per_month",
+      "value": 446,
+      "unit": "USD per month, billed annually",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Growth plan card headline prints $446/mo and is marked Recommended."
+    },
+    {
+      "id": "clay.growth.faq_starting_monthly_usd",
+      "value": 495,
+      "unit": "USD per month",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "FAQ: Growth (starting at $495/mo), includes 6,000 Data Credits and 40,000 Actions/mo. Docs repeat Starting at $495/month."
+    },
+    {
+      "id": "clay.launch.card_label_credits_conflict",
+      "value": 3000,
+      "unit": "data credits per month",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "status": "conflict",
+      "source_note": "Launch card also prints the label 3K data credits/mo beside a slider whose first stop is 2.5K/mo ($125/mo). FAQ and docs say 2,500. The calculator uses 2,500."
+    },
+    {
+      "id": "clay.enterprise.faq_actions_floor",
+      "value": 200000,
+      "unit": "actions per month, minimum of a plus range",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "status": "conflict",
+      "conflict_group": "enterprise_actions_floor",
+      "source_note": "Pricing FAQ: Enterprise includes 200,000+ Actions/mo."
+    },
+    {
+      "id": "clay.enterprise.docs_actions_floor",
+      "value": 100000,
+      "unit": "actions per month, minimum of a plus range",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "status": "conflict",
+      "conflict_group": "enterprise_actions_floor",
+      "source_note": "Plans & billing: Enterprise actions are 100,000+ per month (custom). Actions & Data Credits doc also lists Enterprise at 100,000+."
+    },
+    {
+      "id": "clay.enterprise.credits_floor",
+      "value": 100000,
+      "unit": "data credits per month, minimum of a plus range",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: Enterprise includes 100,000+ Data Credits. Docs repeat 100,000+ per month (custom)."
+    },
+    {
+      "id": "clay.docs.launch_records_per_month_guidance",
+      "value": 1000,
+      "unit": "records per month",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing positions Launch as best for teams enriching less than 1,000 records per month."
+    },
+    {
+      "id": "clay.docs.growth_records_high_guidance",
+      "value": 10000,
+      "unit": "records per month",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03",
+      "source_note": "Plans & billing positions Growth as best for teams enriching 1,000 to 10,000 records per month, and Enterprise for 10,000+."
+    },
+    {
+      "id": "clay.source_sync_self_serve_days",
+      "value": 1,
+      "unit": "day",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: source sync frequency is 1 day on Free, Launch, and Growth."
+    },
+    {
+      "id": "clay.enterprise.source_sync_minutes",
+      "value": 15,
+      "unit": "minutes",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: Enterprise source sync frequency is 15 min."
+    }
+  ],
+  "statements": [
+    {
+      "id": "clay.free.price",
+      "text": "The Free plan card shows the price as Free.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.enterprise.price",
+      "text": "Enterprise price is Custom. The FAQ says custom pricing with an annual commitment. A dollar price is not publicly listed.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "display": "Custom (contact sales)"
+    },
+    {
+      "id": "clay.seats",
+      "text": "Free includes unlimited seats and tables. The comparison table lists tables and users per workspace as Unlimited on Free, Launch, Growth, and Enterprise.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.actions_do_not_roll",
+      "text": "Actions reset each billing cycle and do not roll over. Actions cannot be purchased as one-time top-ups.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.credits_roll_monthly",
+      "text": "Data Credits roll over. On monthly plans the maximum balance is capped at 2× the monthly credit limit. The pricing comparison table phrases the Launch and Growth rollover cell as Up to 1 month’s credits and 15% of annual credits.",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.no_result_free",
+      "text": "If an enrichment returns no result, Clay says you are not charged Data Credits or Actions.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.byok",
+      "text": "Bring-your-own API keys skip Data Credit costs and still use Actions. The pricing FAQ says each such run counts as one Action.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.ai_pricing_split",
+      "text": "Clay offers fixed Data Credit prices for most models and variable, token-based prices for token-intensive models, which it says are charged at cost with no markup. Variable models show an estimate marked with a tilde.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.phone_not_on_free_or_trial",
+      "text": "Phone number enrichment is not included on Free. Docs say phone number enrichments are not available during the trial.",
+      "source_url": "https://university.clay.com/docs/plans-and-billing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.growth_fences",
+      "text": "Growth adds CRM auto-sync and enrichment, HTTP API integrations, webhooks, web intent signals, audience pushes to ad platforms, and priority support. Those rows are Not included on Launch in the comparison table.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.enterprise_fences",
+      "text": "Enterprise adds unlimited audience imports, SSO/SAML, SCIM, IP allowlists, credit budgeting, RBAC, warehouse sync, bulk enrichment above 50K records, a 15-minute source sync, and a dedicated growth strategist. The call to action is Get a demo.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "clay.card_requirement_unlisted",
+      "text": "Whether the Free plan or the 14-day trial requires a credit card is not publicly stated on the pricing page or the plans-and-billing doc retrieved on this date.",
+      "source_url": "https://www.clay.com/pricing",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "clay.action_exact_rate_unlisted",
+      "text": "Clay does not publish an exact dollar price per Action, only that Actions start at less than $0.01 and cost a few tenths of a penny.",
+      "source_url": "https://university.clay.com/docs/actions-data-credits",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    }
+  ],
+  "ladders": {
+    "launch_actions_monthly": [
+      {"id": "clay.launch.actions.m.15k", "allowance": 15000, "allowance_unit": "actions per month", "value": 60, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly action slider: 15K/mo ($60/mo)."},
+      {"id": "clay.launch.actions.m.40k", "allowance": 40000, "allowance_unit": "actions per month", "value": 150, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly action slider: 40K/mo ($150/mo)."},
+      {"id": "clay.launch.actions.m.60k", "allowance": 60000, "allowance_unit": "actions per month", "value": 200, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly action slider: 60K/mo ($200/mo)."},
+      {"id": "clay.launch.actions.m.100k", "allowance": 100000, "allowance_unit": "actions per month", "value": 290, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly action slider: 100K/mo ($290/mo)."},
+      {"id": "clay.launch.actions.m.200k", "allowance": 200000, "allowance_unit": "actions per month", "value": 540, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly action slider: 200K/mo ($540/mo)."}
+    ],
+    "launch_actions_annual": [
+      {"id": "clay.launch.actions.a.15k", "allowance": 15000, "allowance_unit": "actions per month (180K/yr printed on page)", "value": 54, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual action slider: 180K/yr ($54/mo)."},
+      {"id": "clay.launch.actions.a.40k", "allowance": 40000, "allowance_unit": "actions per month (480K/yr printed on page)", "value": 135, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual action slider: 480K/yr ($135/mo)."},
+      {"id": "clay.launch.actions.a.60k", "allowance": 60000, "allowance_unit": "actions per month (720K/yr printed on page)", "value": 180, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual action slider: 720K/yr ($180/mo)."},
+      {"id": "clay.launch.actions.a.100k", "allowance": 100000, "allowance_unit": "actions per month (1.2M/yr printed on page)", "value": 261, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual action slider: 1.2M/yr ($261/mo)."},
+      {"id": "clay.launch.actions.a.200k", "allowance": 200000, "allowance_unit": "actions per month (2.4M/yr printed on page)", "value": 486, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual action slider: 2.4M/yr ($486/mo)."}
+    ],
+    "launch_credits_monthly": [
+      {"id": "clay.launch.credits.m.2_5k", "allowance": 2500, "allowance_unit": "data credits per month", "value": 125, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly data-credit slider: 2.5K/mo ($125/mo)."},
+      {"id": "clay.launch.credits.m.6k", "allowance": 6000, "allowance_unit": "data credits per month", "value": 290, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly data-credit slider: 6K/mo ($290/mo)."},
+      {"id": "clay.launch.credits.m.10k", "allowance": 10000, "allowance_unit": "data credits per month", "value": 460, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly data-credit slider: 10K/mo ($460/mo)."},
+      {"id": "clay.launch.credits.m.20k", "allowance": 20000, "allowance_unit": "data credits per month", "value": 880, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly data-credit slider: 20K/mo ($880/mo)."},
+      {"id": "clay.launch.credits.m.50k", "allowance": 50000, "allowance_unit": "data credits per month", "value": 2125, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch monthly data-credit slider: 50K/mo ($2,125/mo)."}
+    ],
+    "launch_credits_annual": [
+      {"id": "clay.launch.credits.a.2_5k", "allowance": 2500, "allowance_unit": "data credits per month (30K/yr printed on page)", "value": 113, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual data-credit slider: 30K/yr ($113/mo)."},
+      {"id": "clay.launch.credits.a.6k", "allowance": 6000, "allowance_unit": "data credits per month (72K/yr printed on page)", "value": 261, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual data-credit slider: 72K/yr ($261/mo)."},
+      {"id": "clay.launch.credits.a.10k", "allowance": 10000, "allowance_unit": "data credits per month (120K/yr printed on page)", "value": 414, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual data-credit slider: 120K/yr ($414/mo)."},
+      {"id": "clay.launch.credits.a.20k", "allowance": 20000, "allowance_unit": "data credits per month (240K/yr printed on page)", "value": 792, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual data-credit slider: 240K/yr ($792/mo)."},
+      {"id": "clay.launch.credits.a.50k", "allowance": 50000, "allowance_unit": "data credits per month (600K/yr printed on page)", "value": 1913, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Launch annual data-credit slider: 600K/yr ($1,913/mo)."}
+    ],
+    "growth_actions_monthly": [
+      {"id": "clay.growth.actions.m.40k", "allowance": 40000, "allowance_unit": "actions per month", "value": 205, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly action slider: 40K actions/mo ($205/mo)."},
+      {"id": "clay.growth.actions.m.60k", "allowance": 60000, "allowance_unit": "actions per month", "value": 290, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly action slider: 60K actions/mo ($290/mo)."},
+      {"id": "clay.growth.actions.m.100k", "allowance": 100000, "allowance_unit": "actions per month", "value": 450, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly action slider: 100K actions/mo ($450/mo)."},
+      {"id": "clay.growth.actions.m.200k", "allowance": 200000, "allowance_unit": "actions per month", "value": 850, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly action slider: 200K actions/mo ($850/mo)."}
+    ],
+    "growth_actions_annual": [
+      {"id": "clay.growth.actions.a.40k", "allowance": 40000, "allowance_unit": "actions per month (480K/yr printed on page)", "value": 185, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual action slider: 480K/yr ($185/mo)."},
+      {"id": "clay.growth.actions.a.60k", "allowance": 60000, "allowance_unit": "actions per month (720K/yr printed on page)", "value": 261, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual action slider: 720K/yr ($261/mo)."},
+      {"id": "clay.growth.actions.a.100k", "allowance": 100000, "allowance_unit": "actions per month (1.2M/yr printed on page)", "value": 405, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual action slider: 1.2M/yr ($405/mo)."},
+      {"id": "clay.growth.actions.a.200k", "allowance": 200000, "allowance_unit": "actions per month (2.4M/yr printed on page)", "value": 765, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual action slider: 2.4M/yr ($765/mo)."}
+    ],
+    "growth_credits_monthly": [
+      {"id": "clay.growth.credits.m.6k", "allowance": 6000, "allowance_unit": "data credits per month", "value": 290, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly data-credit slider: 6K/mo ($290/mo)."},
+      {"id": "clay.growth.credits.m.10k", "allowance": 10000, "allowance_unit": "data credits per month", "value": 460, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly data-credit slider: 10K/mo ($460/mo)."},
+      {"id": "clay.growth.credits.m.20k", "allowance": 20000, "allowance_unit": "data credits per month", "value": 880, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly data-credit slider: 20K/mo ($880/mo)."},
+      {"id": "clay.growth.credits.m.50k", "allowance": 50000, "allowance_unit": "data credits per month", "value": 2125, "unit": "USD per month", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth monthly data-credit slider: 50K/mo ($2,125/mo)."}
+    ],
+    "growth_credits_annual": [
+      {"id": "clay.growth.credits.a.6k", "allowance": 6000, "allowance_unit": "data credits per month (72K/yr printed on page)", "value": 261, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual data-credit slider: 72K/yr ($261/mo)."},
+      {"id": "clay.growth.credits.a.10k", "allowance": 10000, "allowance_unit": "data credits per month (120K/yr printed on page)", "value": 413, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual data-credit slider: 120K/yr ($413/mo). Launch prints $414/mo for the same 120K/yr stop."},
+      {"id": "clay.growth.credits.a.20k", "allowance": 20000, "allowance_unit": "data credits per month (240K/yr printed on page)", "value": 792, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual data-credit slider: 240K/yr ($792/mo)."},
+      {"id": "clay.growth.credits.a.50k", "allowance": 50000, "allowance_unit": "data credits per month (600K/yr printed on page)", "value": 1913, "unit": "USD per month, billed annually", "source_url": "https://www.clay.com/pricing", "verified_date": "2026-12-03", "source_note": "Growth annual data-credit slider: 600K/yr ($1,913/mo)."}
+    ]
+  }
+}

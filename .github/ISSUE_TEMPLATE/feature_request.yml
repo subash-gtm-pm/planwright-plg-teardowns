@@ -1,0 +1,19 @@
+name: Feature request
+description: A new teardown, a calculator control, or a documentation gap.
+title: "[feature] "
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem
+      description: Who is blocked, and what decision they cannot make.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposal
+      description: If this adds a number, name the public URL it would come from. Do not include an unsourced price.
+    validations:
+      required: true

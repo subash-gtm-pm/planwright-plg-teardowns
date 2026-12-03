@@ -1,0 +1,29 @@
+{
+  "name": "planwright",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Planwright — public PLG and pricing teardowns by Subash S.",
+  "scripts": {
+    "dev": "vite --host 0.0.0.0 --port 4731",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview --host 0.0.0.0 --port 4731",
+    "test": "vitest run",
+    "lint": "eslint src tests",
+    "validate": "vitest run tests/pricing-schema.test.ts",
+    "check:dist": "node scripts/check-dist.mjs"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.16.0",
+    "@types/node": "^22.20.7",
+    "eslint": "^9.16.0",
+    "marked": "^15.0.6",
+    "typescript": "^5.7.2",
+    "typescript-eslint": "^8.18.0",
+    "vite": "^6.0.3",
+    "vitest": "^2.1.8"
+  },
+  "dependencies": {
+    "mermaid": "^12.4.1"
+  }
+}

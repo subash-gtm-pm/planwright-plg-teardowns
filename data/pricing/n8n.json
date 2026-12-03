@@ -1,0 +1,421 @@
+{
+  "schema_version": 1,
+  "slug": "n8n",
+  "company": "n8n",
+  "product": "n8n Cloud and self-hosted plans",
+  "verified_date": "2026-12-03",
+  "currency": "EUR",
+  "value_metric": "Monthly workflow executions. One execution is a full workflow run, regardless of steps. Users and workflows are unlimited. Assistant credits are a separate meter.",
+  "third_company_note": "Perplexity was the preferred third company. On 2026-12-03, curl to https://www.perplexity.ai/hub/pricing, https://www.perplexity.ai/pro, and the Perplexity help-center pricing articles returned HTTP 403. n8n is the replacement named in the brief.",
+  "retrievals": [
+    {
+      "requested_url": "https://n8n.io/pricing/",
+      "effective_url": "https://n8n.io/pricing/",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL"
+    },
+    {
+      "requested_url": "https://support.n8n.io/article/can-i-add-more-executions",
+      "effective_url": "https://support.n8n.io/article/can-i-add-more-executions",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL"
+    },
+    {
+      "requested_url": "https://support.n8n.io/article/fewer-assistant-credits-october-2026",
+      "effective_url": "https://support.n8n.io/article/fewer-assistant-credits-october-2026",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL"
+    },
+    {
+      "requested_url": "https://support.n8n.io/article/how-to-modify-your-custom-plan-execution-limits-yermygbc2tk96rqg24r4ajdp",
+      "effective_url": "https://support.n8n.io/article/how-to-modify-your-custom-plan-execution-limits-yermygbc2tk96rqg24r4ajdp",
+      "http_status": 200,
+      "retrieved_on": "2026-12-03",
+      "method": "curl -fsSL"
+    }
+  ],
+  "catalog_note": "Rendered plan cards show the annual monthly-equivalent for the default execution stop only (Starter 2.5K at 20€, Pro 10K at 50€, Business 40K at 667€). The page's embedded catalog also lists monthly euro prices and additional execution stops. Both are from the same public URL on 2026-12-03. Monthly euro amounts were not present as visible card text in the retrieved HTML.",
+  "plans": [
+    {
+      "id": "starter",
+      "name": "Starter",
+      "hosting": "cloud",
+      "rungs": [
+        {
+          "id": "n8n.starter.2500",
+          "allowance": 2500,
+          "allowance_unit": "workflow executions per month",
+          "value": 24,
+          "unit": "EUR per month",
+          "annual_total": 240,
+          "annual_total_unit": "EUR per year",
+          "source_url": "https://n8n.io/pricing/",
+          "verified_date": "2026-12-03",
+          "source_note": "Embedded catalog: Starter price 24, annualPrice 240, executions 2500. Rendered card: 20€/mo, billed annually, and 2.5K workflow executions. 240/12 = 20."
+        }
+      ]
+    },
+    {
+      "id": "pro",
+      "name": "Pro",
+      "hosting": "cloud",
+      "rungs": [
+        {
+          "id": "n8n.pro.10000",
+          "allowance": 10000,
+          "allowance_unit": "workflow executions per month",
+          "value": 60,
+          "unit": "EUR per month",
+          "annual_total": 600,
+          "annual_total_unit": "EUR per year",
+          "source_url": "https://n8n.io/pricing/",
+          "verified_date": "2026-12-03",
+          "source_note": "Embedded catalog: Pro option price 60, annualPrice 600, executions 10000. Rendered Pro card: 50€/mo, billed annually, and 10K workflow executions. Support article calls this Cloud Pro-1."
+        },
+        {
+          "id": "n8n.pro.50000",
+          "allowance": 50000,
+          "allowance_unit": "workflow executions per month",
+          "value": 145,
+          "unit": "EUR per month",
+          "annual_total": 1450,
+          "annual_total_unit": "EUR per year",
+          "source_url": "https://n8n.io/pricing/",
+          "verified_date": "2026-12-03",
+          "source_note": "Embedded catalog: Pro option price 145, annualPrice 1450, executions 50000. Support article calls this Cloud Pro-2 and states the included allowance is 50,000."
+        }
+      ]
+    },
+    {
+      "id": "business",
+      "name": "Business",
+      "hosting": "self_hosted",
+      "rungs": [
+        {"id": "n8n.business.40000", "allowance": 40000, "allowance_unit": "workflow executions per month", "value": 800, "unit": "EUR per month", "annual_total": 8000, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded catalog: Business price 800, annualPrice 8000, executions 40000. Rendered card prints 667€/mo, billed annually, and 40K workflow executions. 8000/12 rounds to 667."},
+        {"id": "n8n.business.50000", "allowance": 50000, "allowance_unit": "workflow executions per month", "value": 985, "unit": "EUR per month", "annual_total": 9852, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 985, annualPrice 9852, executions 50000. Not the default rendered card."},
+        {"id": "n8n.business.75000", "allowance": 75000, "allowance_unit": "workflow executions per month", "value": 1456, "unit": "EUR per month", "annual_total": 14555, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 1456, annualPrice 14555, executions 75000."},
+        {"id": "n8n.business.100000", "allowance": 100000, "allowance_unit": "workflow executions per month", "value": 1726, "unit": "EUR per month", "annual_total": 17260, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 1726, annualPrice 17260, executions 100000."},
+        {"id": "n8n.business.150000", "allowance": 150000, "allowance_unit": "workflow executions per month", "value": 2189, "unit": "EUR per month", "annual_total": 21890, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 2189, annualPrice 21890, executions 150000."},
+        {"id": "n8n.business.200000", "allowance": 200000, "allowance_unit": "workflow executions per month", "value": 2639, "unit": "EUR per month", "annual_total": 26390, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 2639, annualPrice 26390, executions 200000."},
+        {"id": "n8n.business.300000", "allowance": 300000, "allowance_unit": "workflow executions per month", "value": 3512, "unit": "EUR per month", "annual_total": 35120, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 3512, annualPrice 35120, executions 300000."},
+        {"id": "n8n.business.400000", "allowance": 400000, "allowance_unit": "workflow executions per month", "value": 4381, "unit": "EUR per month", "annual_total": 43810, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 4381, annualPrice 43810, executions 400000."},
+        {"id": "n8n.business.500000", "allowance": 500000, "allowance_unit": "workflow executions per month", "value": 5245, "unit": "EUR per month", "annual_total": 52450, "annual_total_unit": "EUR per year", "source_url": "https://n8n.io/pricing/", "verified_date": "2026-12-03", "source_note": "Embedded Business catalog stop: price 5245, annualPrice 52450, executions 500000."}
+      ]
+    }
+  ],
+  "numbers": [
+    {
+      "id": "n8n.card.starter_annual_monthly_equivalent",
+      "value": 20,
+      "unit": "EUR per month, billed annually",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Rendered Starter card: 20€/mo, billed annually."
+    },
+    {
+      "id": "n8n.card.pro_annual_monthly_equivalent",
+      "value": 50,
+      "unit": "EUR per month, billed annually",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Rendered Pro card: 50€/mo, billed annually, beside the 10K execution stop."
+    },
+    {
+      "id": "n8n.card.business_annual_monthly_equivalent",
+      "value": 667,
+      "unit": "EUR per month, billed annually",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Rendered Business card: 667€/mo, billed annually, beside the 40K execution stop."
+    },
+    {
+      "id": "n8n.annual_save_percent_label",
+      "value": 17,
+      "unit": "percent",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Billing toggle tooltip text: (Save 17%). The catalog annual totals equal 10 months of the monthly price, which is 16.67% off, not a separate 17% rate card."
+    },
+    {
+      "id": "n8n.pro2_extra_per_thousand_eur",
+      "value": 2,
+      "unit": "EUR per 1000 extra monthly executions",
+      "source_url": "https://support.n8n.io/article/can-i-add-more-executions",
+      "verified_date": "2026-12-03",
+      "source_note": "Support article, updated 27 Aug 2026: Cloud Pro-2 Monthly can add executions up to a total of 500,000, paying an extra 2€/$/£ (or 12.5R$) plus sales tax per 1,000 extra monthly executions."
+    },
+    {
+      "id": "n8n.pro2_self_serve_cap",
+      "value": 500000,
+      "unit": "workflow executions per month",
+      "source_url": "https://support.n8n.io/article/can-i-add-more-executions",
+      "verified_date": "2026-12-03",
+      "source_note": "Above 500,000 monthly executions, the article points to Enterprise via a sales form."
+    },
+    {
+      "id": "n8n.assistant_credit_usd",
+      "value": 0.01,
+      "unit": "USD per Assistant credit",
+      "source_url": "https://support.n8n.io/article/fewer-assistant-credits-october-2026",
+      "verified_date": "2026-12-03",
+      "source_note": "Help article: each Assistant credit has a fixed value of 1 cent, so 100 credits equal $1. Plan prices on n8n.io are in euros; this credit value is stated in dollars."
+    },
+    {
+      "id": "n8n.assistant.starter",
+      "value": 1600,
+      "unit": "Assistant credits per month",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Starter card and comparison table: 1,600 Assistant credits/month. The 1 October 2026 help article lists Starter at 1,600 from that date."
+    },
+    {
+      "id": "n8n.assistant.pro1",
+      "value": 4000,
+      "unit": "Assistant credits per month",
+      "source_url": "https://support.n8n.io/article/fewer-assistant-credits-october-2026",
+      "verified_date": "2026-12-03",
+      "source_note": "From 1 October 2026, Pro-1 (10k executions) includes 4,000 Assistant credits. The pricing FAQ says 4,000 or 9,600 on Pro depending on plan size."
+    },
+    {
+      "id": "n8n.assistant.pro2",
+      "value": 9600,
+      "unit": "Assistant credits per month",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pro card: Up to 9,600 Assistant credits/month. Help article: Pro-2 (50k executions) is 9,600 from 1 October 2026."
+    },
+    {
+      "id": "n8n.trial.executions",
+      "value": 1000,
+      "unit": "workflow executions",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: Cloud trial limits include 1,000 executions."
+    },
+    {
+      "id": "n8n.trial.concurrent",
+      "value": 5,
+      "unit": "concurrent executions",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: Cloud trial includes 5 concurrent executions."
+    },
+    {
+      "id": "n8n.trial.timeout_seconds",
+      "value": 180,
+      "unit": "seconds",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: Cloud trial has a 180-second execution timeout."
+    },
+    {
+      "id": "n8n.trial.assistant_credits",
+      "value": 800,
+      "unit": "Assistant credits",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: 800 Assistant credits on the Cloud trial. The October 2026 help article calls this a one-time allowance of 800 credits."
+    },
+    {
+      "id": "n8n.trial.ai_credits_extra",
+      "value": 100,
+      "unit": "AI credits",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ also says the Cloud trial includes 800 Assistant credits, plus 100 AI credits. The October help article does not repeat the 100 AI credits figure."
+    },
+    {
+      "id": "n8n.business_trial_days",
+      "value": 14,
+      "unit": "days",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing FAQ: a Business plan free trial is full Business access for 14 days. A credit card is required for that trial."
+    },
+    {
+      "id": "n8n.startup_discount_percent",
+      "value": 50,
+      "unit": "percent off Business",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pricing page: Under 20 employees? Check if you qualify for our Startup plan and get 50% off Business."
+    },
+    {
+      "id": "n8n.startup_employee_cap",
+      "value": 20,
+      "unit": "employees",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Startup plan eligibility line: Under 20 employees."
+    },
+    {
+      "id": "n8n.starter.concurrent",
+      "value": 5,
+      "unit": "concurrent executions",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Starter card: 5 concurrent executions. Comparison table repeats 5."
+    },
+    {
+      "id": "n8n.pro.concurrent_low",
+      "value": 20,
+      "unit": "concurrent executions",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table, Pro column, concurrent executions: 20 / 50."
+    },
+    {
+      "id": "n8n.pro.concurrent_high",
+      "value": 50,
+      "unit": "concurrent executions",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pro card: Up to 50 concurrent executions. Comparison table prints 20 / 50."
+    },
+    {
+      "id": "n8n.enterprise.concurrent_floor",
+      "value": 200,
+      "unit": "concurrent executions",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Enterprise card and comparison table: 200+ concurrent executions."
+    },
+    {
+      "id": "n8n.starter.duration_minutes",
+      "value": 5,
+      "unit": "minutes",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: max execution duration is 5 min on Starter."
+    },
+    {
+      "id": "n8n.pro.duration_minutes",
+      "value": 40,
+      "unit": "minutes",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Comparison table: max execution duration is 40 min on Pro and on the Enterprise column."
+    },
+    {
+      "id": "n8n.starter.shared_projects",
+      "value": 1,
+      "unit": "shared projects",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Starter card: 1 shared project."
+    },
+    {
+      "id": "n8n.pro.shared_projects",
+      "value": 3,
+      "unit": "shared projects",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Pro card: 3 shared projects."
+    },
+    {
+      "id": "n8n.business.shared_projects",
+      "value": 6,
+      "unit": "shared projects",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Business card: 6 shared projects."
+    },
+    {
+      "id": "n8n.business.employee_line",
+      "value": 100,
+      "unit": "employees",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "source_note": "Business card description: For companies with < 100 employees needing collaboration and scale."
+    }
+  ],
+  "statements": [
+    {
+      "id": "n8n.unlimited_users",
+      "text": "All plans include unlimited users and workflows and every integration. Pricing is based on monthly workflow executions, regardless of complexity.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "n8n.execution_definition",
+      "text": "An execution is a single run of an entire workflow. Step count does not change the execution count.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "n8n.reset_calendar",
+      "text": "Executions reset on the 1st day of each calendar month, regardless of billing date. Annual billing does not change the monthly allowance and there is no separate yearly execution pool. Raising a limit does not reset executions already used that month.",
+      "source_url": "https://support.n8n.io/article/can-i-add-more-executions",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "n8n.pro2_annual_not_self_serve",
+      "text": "Cloud Pro-2 Annual cannot add executions above 50,000 in self-serve. The help article says to email help@n8n.io. The price of those extra annual executions is not publicly listed.",
+      "source_url": "https://support.n8n.io/article/can-i-add-more-executions",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "n8n.starter_overage_unlisted",
+      "text": "The comparison table says overage fees are Capped on Starter and Pro and Custom on Enterprise. It does not print a euro amount for that cap. Starter and Pro-1 cannot buy the Pro-2 extra-execution pack; the public path is to upgrade.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "n8n.enterprise_price",
+      "text": "Enterprise executions are Custom and the card says Contact Sales. The embedded catalog stores price -1 for the Enterprise option, which is not a customer-facing price.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "display": "Custom (contact sales)"
+    },
+    {
+      "id": "n8n.business_not_on_cloud",
+      "text": "The Business plan is currently only available for self-hosted n8n. The pricing FAQ says it is not yet available on n8n Cloud. The card disclaimer says Self-hosted only.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "n8n.cloud_trial_no_card",
+      "text": "No credit card is required for the n8n Cloud trial. Starter and Pro cards repeat No credit card required. A credit card is required for the Business plan free trial.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "n8n.assistant_no_rollover",
+      "text": "Assistant credits refresh every month and unused credits do not roll over. Running a workflow does not use Assistant credits. Extra credits can be purchased. On self-hosted n8n, Assistant preview is bring-your-own-key, so no credit limits apply.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03"
+    },
+    {
+      "id": "n8n.business_assistant_unlisted",
+      "text": "The October 2026 credit table lists Starter, Pro-1, and Pro-2 only. The Business card says Assistant (preview) and does not print a monthly credit count. That count is not publicly listed in the sources retrieved.",
+      "source_url": "https://support.n8n.io/article/fewer-assistant-credits-october-2026",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "n8n.enterprise_assistant",
+      "text": "The comparison table lists Assistant credits for Enterprise as N/A, and the Enterprise card says Assistant preview on request.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "n8n.community_edition",
+      "text": "A standard self-hosted version of n8n is available on GitHub. The pricing page does not list a price for it.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03",
+      "display": "Not publicly listed"
+    },
+    {
+      "id": "n8n.sso_on_business",
+      "text": "SSO and LDAP are listed on the Business card, not held for Enterprise. Enterprise adds unlimited shared projects, external secret store, log streaming, extended data retention, and dedicated support with an SLA.",
+      "source_url": "https://n8n.io/pricing/",
+      "verified_date": "2026-12-03"
+    }
+  ]
+}

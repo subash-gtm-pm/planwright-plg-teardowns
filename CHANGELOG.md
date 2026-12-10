@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Added a plain-English introduction, a reading guide, teardown context and takeaways, and a glossary. Calculator behavior is unchanged.
+
 ## 1.0.0 — 2026-12-03
 
 - First public portfolio: Clay, Cursor (resolved that day to the Grok Build / X Subscription price list), and n8n.

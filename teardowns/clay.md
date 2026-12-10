@@ -1,6 +1,20 @@
 # Clay: two meters, one argument with itself
 
-Clay sells GTM infrastructure. The pricing page, retrieved 3 December 2026 from [clay.com/pricing](https://www.clay.com/pricing), does not sell seats. It sells a platform meter and a data wallet, then argues with itself about what the bundle costs.
+## Context
+
+Clay is a go-to-market (GTM) data product: a team uses it to find people and companies and fill in the facts a seller needs. Its motion is product-led growth (PLG), which means a buyer can start in the product before they talk to sales. A seat, here, means a priced person. Clay does not sell seats. Its value metric, the unit the bill is tied to, is a pair: an action (one piece of platform work, such as an enrichment or an export) and a data credit (the wallet that buys data from Clay’s marketplace). That split is why the page is interesting. The pricing page also argues with itself about what the starter bundle costs.
+
+The page was retrieved on 3 December 2026 from [clay.com/pricing](https://www.clay.com/pricing), with the rules cross-checked against Clay’s plans and credits docs.
+
+<aside class="takeaways">
+<h2>Key takeaways</h2>
+<ul>
+<li>Unlimited users on every plan. The bill moves with actions and data credits, not headcount.</li>
+<li>The Launch card prints $167/mo on annual billing. The FAQ on the same page says Launch starts at $185/mo. The Growth card prints $446/mo. The FAQ says $495/mo. The sliders add up to both pairs. The page never labels the sum.</li>
+<li>Actions expire and cannot be topped up. Data credits can roll, with a cap, and Launch and Growth can buy more at a 30% premium. The page does not print the unit that 30% applies to.</li>
+<li>Enterprise is Custom. Phone-number enrichment is held back from the free plan and from the trial, which is the paid trigger.</li>
+</ul>
+</aside>
 
 ```mermaid
 flowchart LR
@@ -16,7 +30,7 @@ flowchart LR
 
 ## 1. Pricing page and packaging
 
-The value metric is a pair. Actions “measure platform usage: enrichment and GTM execution.” Data credits “buy data and AI from vendors in Clay’s marketplace.” That split matches the cost structure. Orchestration is mostly Clay’s own compute. A phone number or a firmographic field is someone else’s COGS, passed through a marketplace of what the page calls 150+ providers in one place and 200+ in the navigation. A single seat price would hide that. Clay refused the seat price. The comparison table lists unlimited tables and users on Free, Launch, Growth, and Enterprise.
+The value metric is a pair. Actions “measure platform usage: enrichment and GTM execution.” Data credits “buy data and AI from vendors in Clay’s marketplace.” That split matches the cost structure. Orchestration is mostly Clay’s own compute. A phone number or a firmographic field is someone else’s COGS (the direct cost of the data), passed through a marketplace of what the page calls 150+ providers in one place and 200+ in the navigation. A single seat price would hide that. Clay refused the seat price. The comparison table lists unlimited tables and users on Free, Launch, Growth, and Enterprise.
 
 The page still fails the test a revenue architect cares about: can a buyer see the price.
 

@@ -169,6 +169,16 @@ td:first-child { font-weight: 650; }
 .prose { max-width: 74ch; }
 .prose h1 { max-width: none; font-size: clamp(2rem, 4vw, 3.2rem); }
 .prose h2 { margin-top: 2rem; font-size: 1.7rem; border-top: 1px solid var(--line); padding-top: 1rem; }
+.takeaways {
+  background: var(--paper-2);
+  border: 1px solid var(--ink);
+  border-left: 4px solid var(--copper);
+  border-radius: 8px;
+  padding: 0.2rem 1rem 0.4rem;
+  margin: 1rem 0 1.5rem;
+}
+.takeaways h2 { margin-top: 0.6rem; border-top: 0; padding-top: 0; font-size: 1.35rem; }
+.takeaways ul { margin-top: 0.4rem; }
 .prose h3 { font-size: 1.25rem; }
 .prose blockquote {
   margin: 1rem 0;

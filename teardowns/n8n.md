@@ -1,8 +1,20 @@
 # n8n: you can build forever, and you pay when it runs
 
-n8n’s pricing page, retrieved 3 December 2026 from [n8n.io/pricing](https://n8n.io/pricing/), opens with the sentence that matters. All plans include unlimited users, unlimited workflows, and every integration. The price is monthly workflow executions, regardless of complexity. One execution is one full run. Steps are free. That is a direct answer to tools that bill the operation inside the workflow.
+## Context
 
-Perplexity was the preferred third company for this portfolio. Curl to the Perplexity pricing and help-center URLs returned HTTP 403 on the same day. n8n is the replacement, and it earns the seat: its meter is neither Clay’s wallet nor Cursor’s seat.
+n8n is a workflow automation product. A team builds a workflow, a chain of steps, and n8n runs it when a schedule or an event fires. The commercial motion on the cloud plans is product-led: the trial does not ask for a card. A seat would be a priced person. n8n does not charge for seats or for steps. Its value metric, the unit on the bill, is an execution: one finished run of a workflow, however many steps are inside it.
+
+Perplexity was the preferred third company for this portfolio. On 3 December 2026, curl to its pricing URLs returned HTTP 403, so those pages are not a source. n8n replaced it because its meter is neither Clay’s data wallet nor Cursor’s seat. The pricing page is [n8n.io/pricing](https://n8n.io/pricing/).
+
+<aside class="takeaways">
+<h2>Key takeaways</h2>
+<ul>
+<li>Unlimited users and unlimited steps. You pay when a workflow runs to completion.</li>
+<li>The cards, with annual billing selected, print Starter at €20/mo for 2,500 executions, Pro at €50/mo for 10,000, and Business at €667/mo for 40,000. Business is self-hosted only. The monthly catalog prices are €24, €60, €145, and €800. The toggle says save 17%.</li>
+<li>There is no cloud stop between 10,000 and 50,000 executions. Monthly Pro-2 can add executions at €2 per 1,000, up to 500,000. Annual Pro-2 cannot buy that pack self-serve, and the price of those extra annual executions is not published.</li>
+<li>Assistant credits are a second meter, for the building assistant. Running a workflow does not spend them. Enterprise execution volume is Custom.</li>
+</ul>
+</aside>
 
 ```mermaid
 flowchart LR

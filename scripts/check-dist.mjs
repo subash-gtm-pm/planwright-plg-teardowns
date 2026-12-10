@@ -1,3 +1,8 @@
+/**
+ * After `vite build`, confirm dist/index.html exists and that every local
+ * src/href in it points at a file that was actually emitted. External and
+ * hash links are ignored. Run from the repo root.
+ */
 import { existsSync, readFileSync, readdirSync, statSync } from "node:fs";
 import { join } from "node:path";
 

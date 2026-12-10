@@ -3,6 +3,7 @@ import { marked } from "marked";
 import clayMd from "../teardowns/clay.md?raw";
 import cursorMd from "../teardowns/cursor.md?raw";
 import n8nMd from "../teardowns/n8n.md?raw";
+import guideMd from "../docs/guide.md?raw";
 import clay from "../data/pricing/clay.json";
 import cursor from "../data/pricing/cursor.json";
 import n8n from "../data/pricing/n8n.json";
@@ -20,6 +21,7 @@ const routes = [
   { href: "#/cursor", id: "cursor", label: "Cursor" },
   { href: "#/n8n", id: "n8n", label: "n8n" },
   { href: "#/simulator", id: "simulator", label: "Simulator" },
+  { href: "#/guide", id: "guide", label: "How to read" },
   { href: "#/sources", id: "sources", label: "Sources" },
 ];
 
@@ -76,6 +78,7 @@ function page(id: string): string {
   if (id === "cursor") return teardownPage("Cursor", cursorMd);
   if (id === "n8n") return teardownPage("n8n", n8nMd);
   if (id === "simulator") return simulatorPage();
+  if (id === "guide") return teardownPage("How to read", guideMd, "Start here");
   if (id === "sources") return sourcesPage();
   return homePage();
 }
@@ -92,12 +95,16 @@ function homePage(): string {
       <div>
         <p class="kicker">Portfolio 12 · PLG and pricing teardowns</p>
         <h1>Three meters. Three ways a pricing page hides the bill.</h1>
-        <p class="dek">A source-locked reading of how Clay, Cursor, and n8n charge for work. Every tier, credit, and limit below was read off a public page on 3 December 2026. Where a price is custom or missing, it stays missing.</p>
+        <p class="dek">Planwright is Subash S’s portfolio of how three software companies charge. Clay prices the data work, Cursor prices the person plus a usage allowance, and n8n prices a finished automation run. Every figure was copied from a public page on 3 December 2026. If the page did not state a price, this site leaves it blank.</p>
       </div>
       <aside class="stamp">
-        <strong>Verified 3 Dec 2026</strong>
-        <p>Clay’s dual meter, Cursor’s weekly pool inside The X Subscription, and n8n’s execution meter. Perplexity’s pricing URLs returned HTTP 403, so n8n is the third architecture.</p>
+        <strong>One minute, or ten</strong>
+        <p>A recruiter can stop after the three cards and the table. A hiring lead should open one teardown, move the simulator, then read <a href="#/guide">How to read</a>. Same site on GitHub Pages: <a href="https://subash-gtm-pm.github.io/planwright-plg-teardowns/">planwright-plg-teardowns</a>.</p>
       </aside>
+    </section>
+    <section class="section">
+      <h2>Who this is for</h2>
+      <p>The work is aimed at a GTM engineer seat, a revenue architect who owns pricing and packaging, and a product marketing lead reviewing a monetization story. GTM means go-to-market: how a company finds buyers and gets paid. PLG, product-led growth, means the product does a lot of that selling before a salesperson joins. The tests and the static site are how the analysis stays checkable. They are not an application for a general software-engineering role.</p>
     </section>
     <section class="grid-3">
       <article class="card">
@@ -161,13 +168,13 @@ function homePage(): string {
   `;
 }
 
-function teardownPage(title: string, markdown: string): string {
+function teardownPage(title: string, markdown: string, kicker = "verified 3 Dec 2026"): string {
   const html = marked.parse(markdown, { async: false }) as string;
   const withDiagrams = html.replace(
     /<pre><code class="language-mermaid">([\s\S]*?)<\/code><\/pre>/g,
     (_match, code: string) => `<div class="mermaid">${decode(code)}</div>`,
   );
-  return `<article class="prose"><p class="kicker">${title} · verified 3 Dec 2026</p>${withDiagrams}</article>`;
+  return `<article class="prose"><p class="kicker">${title} · ${kicker}</p>${withDiagrams}</article>`;
 }
 
 function decode(value: string): string {
@@ -339,6 +346,10 @@ function quoteCard(quote: CompanyQuote): string {
     </article>`;
 }
 
+/**
+ * Teams have no published annual price. Saying "annual" next to the monthly seat rate
+ * would look like a discount had been applied. This note says the monthly rate was kept.
+ */
 function billingNote(quote: CompanyQuote): string {
   const keptMonthly = quote.lines.some((line) => line.detail.includes("Teams annual price is not publicly listed"));
   if (keptMonthly) return "monthly seat rate kept — Teams annual price is not public";

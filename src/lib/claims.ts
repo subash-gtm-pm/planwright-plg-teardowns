@@ -41,6 +41,7 @@ export function sourcedNumbers(root: unknown): SourcedNumber[] {
   return found;
 }
 
+/** Look up one sourced number by id. Throws if the JSON and the caller have drifted apart. */
 export function mustNumber(root: unknown, id: string): SourcedNumber {
   const hit = sourcedNumbers(root).find((item) => item.id === id);
   if (!hit) throw new Error(`Missing sourced number: ${id}`);

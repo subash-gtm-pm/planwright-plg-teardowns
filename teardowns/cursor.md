@@ -1,6 +1,20 @@
 # Cursor: a seat, a private pool, and a balance everyone shares
 
-On 3 December 2026, [cursor.com/pricing](https://cursor.com/pricing) returned HTTP 200 after redirecting to [grok.com/pricing](https://grok.com/pricing). The help and docs URLs on cursor.com redirected to docs.grok.com. The pages name the coding product **Grok Build** and sell it inside **The X Subscription**: one plan for Grok, Grok Build, and X. This teardown uses that resolved public price list. It does not reconstruct any earlier Cursor menu.
+## Context
+
+Cursor is an AI coding product. On 3 December 2026 its public pricing URL did not stay on cursor.com. [cursor.com/pricing](https://cursor.com/pricing) returned HTTP 200 after redirecting to [grok.com/pricing](https://grok.com/pricing), and the help docs redirected to docs.grok.com. Those pages call the coding product Grok Build and sell it inside The X Subscription, one plan that also covers Grok and X. This teardown uses that resolved price list. It does not reconstruct an older menu from memory.
+
+A seat is a priced person. A pool is the included allowance of model usage. Here the pool is weekly, private to that seat, and its size in dollars is not published. Only multipliers of the Plus plan are. Prepaid credit is money you add for usage the pool does not cover. That combination, a seat plus a hidden allowance plus a shared balance, is the packaging problem.
+
+<aside class="takeaways">
+<h2>Key takeaways</h2>
+<ul>
+<li>Individual prices on the resolved page: Plus $8/mo, Premium $30/mo, Super $100/mo, Ultra $200/mo. Annual totals are $80, $300, $1,000, and $2,000. Teams use the same $30, $100, and $200 seat prices. A Teams annual price is not published, so this portfolio does not invent one.</li>
+<li>Included usage is a weekly pool that does not roll over. Third-party models are outside it and, from Premium up, bill from prepaid credit. Prepaid credit expires 365 days after purchase.</li>
+<li>Teams seats do not share their weekly pools. Enterprise is where the docs say usage is pooled, and the price is Custom.</li>
+<li>Plus at $8 does not include the coding features Premium adds. The jump is a feature fence, not a gentle usage step. A fence is a limit that separates two plans.</li>
+</ul>
+</aside>
 
 ```mermaid
 flowchart LR

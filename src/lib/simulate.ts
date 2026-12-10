@@ -52,6 +52,7 @@ export function validate(input: SimInput): string[] {
   return errors;
 }
 
+/** Smallest published rung whose allowance covers `need`. Null when every rung is short. */
 function pickRung(rungs: Rung[], need: number): Rung | null {
   const sorted = [...rungs].sort((a, b) => a.allowance - b.allowance);
   return sorted.find((rung) => rung.allowance >= need) ?? null;
@@ -70,6 +71,11 @@ function previousRung(rungs: Rung[], chosen: Rung): Rung | null {
   return index > 0 ? sorted[index - 1] : null;
 }
 
+/**
+ * Two readings of Clay's "30% premium," which the page does not attach to a unit price.
+ * One uses the selected rung's implied price per credit. The other uses the published $0.05 floor.
+ * Callers must label both as interpretation. Neither is a checkout price.
+ */
 export function illustrativeCreditTopUp(shortfall: number, rung: Rung): {
   atImpliedTier: number;
   atPublishedFloor: number;
@@ -174,6 +180,7 @@ function quoteClay(input: SimInput): CompanyQuote {
     };
   }
 
+  // Cheapest published pair that covers both meters. Feature fences are applied earlier, by skipping Launch.
   candidates.sort((a, b) => a.cost - b.cost);
   const best = candidates[0];
   const perSeat = best.cost / input.teamSize;
@@ -249,6 +256,10 @@ function cursorPlans(): CursorPlan[] {
   return cursorJson.plans as CursorPlan[];
 }
 
+/**
+ * Individual annual prices are published as yearly totals, so the monthly figure is that total divided by 12.
+ * Teams have no published annual price. Annual billing for a team keeps the monthly seat price and says so.
+ */
 function cursorSeatMonthly(plan: CursorPlan, cadence: Cadence, teams: boolean): { amount: number; note: string; kind: LineItem["kind"] } {
   if (teams) {
     return {
@@ -427,6 +438,10 @@ function quoteCursor(input: SimInput): CompanyQuote {
   };
 }
 
+/**
+ * Runs per seat where Super's higher seat beats Premium, while Super's assumed pool still covers that point.
+ * Valid only in the region where Premium is already in overage and Super is not. The dollars are the caller's assumptions.
+ */
 function describeCursorCrossover(
   rows: Array<{ plan: CursorPlan; seat: { amount: number }; pool: number }>,
   usdPerRun: number,
@@ -505,6 +520,7 @@ function quoteN8n(input: SimInput): CompanyQuote {
     if (input.monthlyRuns <= cap && input.cadence === "monthly") {
       const base = cloudRungs.find((rung) => rung.allowance === 50000);
       if (!base) throw new Error("Pro-2 rung missing");
+      // The help article prices each extra 1,000 executions. A partial thousand still costs one pack.
       const thousands = Math.ceil((input.monthlyRuns - 50000) / 1000);
       const extra = thousands * extraPerThousand;
       const monthly = base.value + extra;
